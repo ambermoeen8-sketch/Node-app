@@ -14,6 +14,9 @@ app.get('/', (req, res) => {
 app.get('/about', (req, res) => {
     res.send('This is my simple Express application.');
 });
+app.get('/signup', (req, res) => {
+    res.send('This is my simple signup page.');
+});
 
 // Start server
 app.listen(PORT, () => {
